@@ -1,0 +1,1 @@
+# ngo-trust-platform
