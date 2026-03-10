@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>India Impact Map — Seva Trust</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<header class="site-header"><nav class="nav-inner">
+  <a href="index.html" class="nav-logo"><div class="nav-logo-icon">🌿</div><div class="nav-logo-text">Seva Trust<span>Changing Lives Since 2012</span></div></a>
+  <div class="nav-links"><a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="programs.html" class="nav-link">Programs</a><a href="events.html" class="nav-link">Events</a><a href="volunteer.html" class="nav-link">Volunteer</a><a href="transparency.html" class="nav-link">Transparency</a><a href="contact.html" class="nav-link">Contact</a></div>
+  <div class="nav-actions"><a href="login.html" class="nav-login">Login</a><a href="donate.html" class="nav-donate">❤ Donate Now</a><button class="hamburger"><span></span><span></span><span></span></button></div>
+</nav></header>
+<div class="mobile-nav"><a href="index.html" class="nav-link">Home</a><a href="programs.html" class="nav-link">Programs</a><a href="donate.html" class="btn btn-primary">❤ Donate Now</a></div>
+
+<section class="page-hero">
+  <div class="container"><div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>India Impact Map</span></div>
+    <h1>Our Reach Across India</h1>
+    <p>24 states, 86 programs, 48,000+ lives — see where we're making a difference.</p>
+  </div></div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <!-- FILTERS -->
+    <div class="map-filters reveal">
+      <button class="map-filter-btn active">🗺 All Impact</button>
+      <button class="map-filter-btn">📚 Education</button>
+      <button class="map-filter-btn">🍱 Food Support</button>
+      <button class="map-filter-btn">🏥 Healthcare</button>
+      <button class="map-filter-btn">🌿 Environment</button>
+      <button class="map-filter-btn">👩 Women Empowerment</button>
+      <button class="map-filter-btn">📅 Events</button>
+      <button class="map-filter-btn">🤝 Volunteers</button>
+    </div>
+
+    <!-- MAP CONTAINER -->
+    <div class="map-wrapper reveal">
+      <div class="map-placeholder" style="min-height:520px;">
+        <div style="text-align:center;color:#fff;position:relative;z-index:1;padding:40px;">
+          <div style="font-size:4rem;margin-bottom:20px;">🗺</div>
+          <h2 style="color:#fff;margin-bottom:12px;">Interactive India Map</h2>
+          <p style="color:rgba(255,255,255,.7);max-width:480px;margin:0 auto 28px;">This interactive map shows real-time NGO activity across 24 states. Hover over states to see local impact data, programs running, and volunteer presence.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:32px;">
+            <div style="display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);padding:8px 14px;border-radius:var(--radius-full);font-size:.82rem;"><span style="width:10px;height:10px;border-radius:50%;background:var(--green-400);display:inline-block;"></span> Active Program</div>
+            <div style="display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);padding:8px 14px;border-radius:var(--radius-full);font-size:.82rem;"><span style="width:10px;height:10px;border-radius:50%;background:var(--earth-300);display:inline-block;"></span> Event Location</div>
+            <div style="display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);padding:8px 14px;border-radius:var(--radius-full);font-size:.82rem;"><span style="width:10px;height:10px;border-radius:50%;background:#60a5fa;display:inline-block;"></span> Volunteer Hub</div>
+          </div>
+          <p style="font-size:.8rem;color:rgba(255,255,255,.45);">Interactive map integration available with Google Maps API or Leaflet.js</p>
+        </div>
+        <!-- Decorative dots to simulate map -->
+        <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none;">
+          <div class="map-dot" style="top:30%;left:25%;"></div>
+          <div class="map-dot" style="top:45%;left:50%;background:var(--earth-500);"></div>
+          <div class="map-dot" style="top:60%;left:35%;"></div>
+          <div class="map-dot" style="top:25%;left:60%;background:#60a5fa;border-color:#60a5fa;box-shadow:0 0 0 4px rgba(96,165,250,.3);"></div>
+          <div class="map-dot" style="top:70%;left:65%;"></div>
+          <div class="map-dot" style="top:40%;left:75%;background:var(--earth-500);"></div>
+          <div class="map-dot" style="top:55%;left:20%;"></div>
+          <div class="map-dot" style="top:35%;left:40%;background:#60a5fa;border-color:#60a5fa;"></div>
+        </div>
+      </div>
+      <div class="map-stats-row">
+        <div class="map-stat"><div class="map-stat-num">24</div><div class="map-stat-label">States Active</div></div>
+        <div class="map-stat"><div class="map-stat-num">186</div><div class="map-stat-label">Districts Covered</div></div>
+        <div class="map-stat"><div class="map-stat-num">48K+</div><div class="map-stat-label">Beneficiaries</div></div>
+        <div class="map-stat"><div class="map-stat-num">1,200+</div><div class="map-stat-label">Volunteers</div></div>
+      </div>
+    </div>
+
+    <!-- State-wise breakdown -->
+    <div class="section-header reveal" style="margin-top:60px;"><div class="eyebrow">State Activity</div><h2>Where We're Most Active</h2></div>
+    <div class="grid-3">
+      <div class="reveal" style="background:#fff;border-radius:var(--radius-xl);padding:28px;box-shadow:var(--shadow-md);">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+          <h4 style="color:var(--green-900);">Maharashtra</h4><span class="badge badge-green">Most Active</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;font-size:.88rem;color:var(--text-mid);">
+          <div style="display:flex;justify-content:space-between;"><span>👥 Beneficiaries</span><strong>12,400</strong></div>
+          <div style="display:flex;justify-content:space-between;"><span>🤝 Volunteers</span><strong>320</strong></div>
+          <div style="display:flex;justify-content:space-between;"><span>📋 Programs</span><strong>18</strong></div>
+          <div style="display:flex;justify-content:space-between;"><span>📅 Events (YTD)</span><strong>42</strong></div>
+        </div>
+        <a href="donate.html" class="btn btn-primary btn-sm" style="margin-top:16px;width:100%;justify-content:center;">Support Maharashtra →</a>
+      </div>
+      <div class="reveal delay-1" style="background:#fff;border-radius:var(--radius-xl);padding:28px;box-shadow:var(--shadow-md);">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+          <h4 style="color:var(--green-900);">Uttar Pradesh</h4><span class="badge badge-earth">Growing</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;font-size:.88rem;color:var(--text-mid);">
+          <div style="display:flex;justify-content:space-between;"><span>👥 Beneficiaries</span><strong>9,800</strong></div>
+          <div style="display:flex;justify-content:space-between;"><span>🤝 Volunteers</span><strong>210</strong></div>
+          <div style="display:flex;justify-content:space-between;"><span>📋 Programs</span><strong>14</strong></div>
+          <div style="display:flex;justify-content:space-between;"><span>📅 Events (YTD)</span><strong>28</strong></div>
+        </div>
+        <a href="donate.html" class="btn btn-primary btn-sm" style="margin-top:16px;width:100%;justify-content:center;">Support UP →</a>
+      </div>
+      <div class="reveal delay-2" style="background:#fff;border-radius:var(--radius-xl);padding:28px;box-shadow:var(--shadow-md);">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+          <h4 style="color:var(--green-900);">Karnataka</h4><span class="badge badge-green">Active</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;font-size:.88rem;color:var(--text-mid);">
+          <div style="display:flex;justify-content:space-between;"><span>👥 Beneficiaries</span><strong>7,200</strong></div>
+          <div style="display:flex;justify-content:space-between;"><span>🤝 Volunteers</span><strong>180</strong></div>
+          <div style="display:flex;justify-content:space-between;"><span>📋 Programs</span><strong>11</strong></div>
+          <div style="display:flex;justify-content:space-between;"><span>📅 Events (YTD)</span><strong>22</strong></div>
+        </div>
+        <a href="donate.html" class="btn btn-primary btn-sm" style="margin-top:16px;width:100%;justify-content:center;">Support Karnataka →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-top"><div class="container"><div class="footer-grid">
+    <div class="footer-brand"><a href="index.html" class="nav-logo" style="margin-bottom:16px;display:inline-flex;"><div class="nav-logo-icon">🌿</div><div class="nav-logo-text">Seva Trust<span>Changing Lives Since 2012</span></div></a><p>A registered NGO committed to building equitable communities across India.</p></div>
+    <div><div class="footer-title">Quick Links</div><div class="footer-links"><a href="about.html">About</a><a href="programs.html">Programs</a><a href="events.html">Events</a><a href="donate.html">Donate</a></div></div>
+    <div><div class="footer-title">Transparency</div><div class="footer-links"><a href="transparency.html">Annual Reports</a></div></div>
+    <div><div class="footer-title">Contact</div><div class="footer-contact"><div class="footer-contact-item"><span class="footer-contact-icon">📞</span><span>+91 98765 43210</span></div></div></div>
+  </div></div></div>
+  <div class="footer-bottom"><div class="container"><p>© 2024 Seva Trust. All rights reserved.</p></div></div>
+</footer>
+<script src="js/main.js"></script>
+</body></html>

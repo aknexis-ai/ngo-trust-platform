@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Donate — Seva Trust</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<header class="site-header"><nav class="nav-inner">
+  <a href="index.html" class="nav-logo"><div class="nav-logo-icon">🌿</div><div class="nav-logo-text">Seva Trust<span>Changing Lives Since 2012</span></div></a>
+  <div class="nav-links"><a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="programs.html" class="nav-link">Programs</a><a href="events.html" class="nav-link">Events</a><a href="volunteer.html" class="nav-link">Volunteer</a><a href="transparency.html" class="nav-link">Transparency</a><a href="contact.html" class="nav-link">Contact</a></div>
+  <div class="nav-actions"><a href="login.html" class="nav-login">Login</a><a href="donate.html" class="nav-donate" style="background:var(--earth-500);">❤ Donate Now</a><button class="hamburger"><span></span><span></span><span></span></button></div>
+</nav></header>
+<div class="mobile-nav"><a href="index.html" class="nav-link">Home</a><a href="programs.html" class="nav-link">Programs</a><a href="events.html" class="nav-link">Events</a><a href="volunteer.html" class="nav-link">Volunteer</a></div>
+
+<section class="page-hero">
+  <div class="container"><div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Donate</span></div>
+    <h1>Make a Difference Today</h1>
+    <p>Every contribution, big or small, creates real impact in real lives. Donate securely and get 80G tax benefits.</p>
+  </div></div>
+</section>
+
+<section class="section bg-off-white">
+  <div class="container">
+    <div class="donate-layout">
+      <!-- FORM -->
+      <div>
+        <div class="donate-form-card">
+          <!-- Step indicator -->
+          <div class="step-indicator" style="margin-bottom:32px;">
+            <div class="step active"><div class="step-num">1</div> Cause</div>
+            <div class="step-line"></div>
+            <div class="step active"><div class="step-num">2</div> Amount</div>
+            <div class="step-line"></div>
+            <div class="step"><div class="step-num">3</div> Details</div>
+            <div class="step-line"></div>
+            <div class="step"><div class="step-num">4</div> Payment</div>
+          </div>
+
+          <form id="donateForm">
+            <!-- Choose Cause -->
+            <h4 style="color:var(--green-900);margin-bottom:16px;">1. Choose a Cause</h4>
+            <div class="cause-options" style="margin-bottom:28px;">
+              <label class="cause-option active"><input type="radio" name="cause" value="education" checked> <span class="cause-option-icon">📚</span><div><div class="cause-option-text">Shiksha Prakaash — Education</div><div style="font-size:.8rem;color:var(--text-muted);">Support 3,200+ children's education</div></div></label>
+              <label class="cause-option"><input type="radio" name="cause" value="food"> <span class="cause-option-icon">🍱</span><div><div class="cause-option-text">Annadan Seva — Food Support</div><div style="font-size:.8rem;color:var(--text-muted);">Feed families in need</div></div></label>
+              <label class="cause-option"><input type="radio" name="cause" value="health"> <span class="cause-option-icon">🏥</span><div><div class="cause-option-text">Arogya Seva — Healthcare</div><div style="font-size:.8rem;color:var(--text-muted);">Free health camps for communities</div></div></label>
+              <label class="cause-option"><input type="radio" name="cause" value="environment"> <span class="cause-option-icon">🌿</span><div><div class="cause-option-text">Harit Bharat — Environment</div><div style="font-size:.8rem;color:var(--text-muted);">Plant trees, restore green cover</div></div></label>
+              <label class="cause-option"><input type="radio" name="cause" value="general"> <span class="cause-option-icon">❤</span><div><div class="cause-option-text">Where It's Needed Most</div><div style="font-size:.8rem;color:var(--text-muted);">We allocate to highest-impact use</div></div></label>
+            </div>
+
+            <!-- Amount -->
+            <h4 style="color:var(--green-900);margin-bottom:16px;">2. Select Donation Amount</h4>
+            <div class="amount-options">
+              <button type="button" class="amount-btn" data-amount="100">₹100</button>
+              <button type="button" class="amount-btn active" data-amount="500">₹500</button>
+              <button type="button" class="amount-btn" data-amount="1000">₹1,000</button>
+              <button type="button" class="amount-btn" data-amount="5000">₹5,000</button>
+            </div>
+            <div class="form-group">
+              <input type="number" id="customAmount" class="form-control" placeholder="Or enter custom amount (₹)" value="500">
+            </div>
+            <div style="display:flex;gap:12px;margin-bottom:28px;">
+              <label style="display:flex;align-items:center;gap:8px;padding:12px 18px;border:1.5px solid var(--cream);border-radius:var(--radius-md);cursor:pointer;flex:1;"><input type="radio" name="freq" value="one_time" checked style="accent-color:var(--green-600);"><div><div style="font-weight:600;font-size:.9rem;">One-time</div><div style="font-size:.78rem;color:var(--text-muted);">Single donation</div></div></label>
+              <label style="display:flex;align-items:center;gap:8px;padding:12px 18px;border:1.5px solid var(--green-400);border-radius:var(--radius-md);cursor:pointer;flex:1;background:var(--green-50);"><input type="radio" name="freq" value="monthly" style="accent-color:var(--green-600);"><div><div style="font-weight:600;font-size:.9rem;">Monthly 🔄</div><div style="font-size:.78rem;color:var(--green-600);">Recurring donation</div></div></label>
+            </div>
+
+            <!-- Donor Info -->
+            <h4 style="color:var(--green-900);margin-bottom:16px;">3. Your Details</h4>
+            <div class="grid-2" style="gap:16px;">
+              <div class="form-group"><label class="form-label">Full Name *</label><input type="text" class="form-control" placeholder="Ramesh Kumar" required></div>
+              <div class="form-group"><label class="form-label">Email *</label><input type="email" class="form-control" placeholder="ramesh@email.com" required></div>
+            </div>
+            <div class="form-group"><label class="form-label">Phone Number *</label><input type="tel" class="form-control" placeholder="+91 98765 43210" required></div>
+            <div class="form-group"><label class="form-label">Message (optional)</label><textarea class="form-control" rows="3" placeholder="A personal note about your donation..."></textarea></div>
+
+            <!-- Payment -->
+            <h4 style="color:var(--green-900);margin-bottom:16px;">4. Payment Method</h4>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:24px;">
+              <label style="text-align:center;padding:14px;border:1.5px solid var(--green-500);border-radius:var(--radius-md);cursor:pointer;background:var(--green-50);">
+                <input type="radio" name="payment" value="upi" checked style="display:none;">
+                <div style="font-size:1.4rem;">📱</div>
+                <div style="font-size:.82rem;font-weight:600;margin-top:4px;">UPI</div>
+              </label>
+              <label style="text-align:center;padding:14px;border:1.5px solid var(--cream);border-radius:var(--radius-md);cursor:pointer;">
+                <input type="radio" name="payment" value="card" style="display:none;">
+                <div style="font-size:1.4rem;">💳</div>
+                <div style="font-size:.82rem;font-weight:600;margin-top:4px;">Card</div>
+              </label>
+              <label style="text-align:center;padding:14px;border:1.5px solid var(--cream);border-radius:var(--radius-md);cursor:pointer;">
+                <input type="radio" name="payment" value="netbanking" style="display:none;">
+                <div style="font-size:1.4rem;">🏦</div>
+                <div style="font-size:.82rem;font-weight:600;margin-top:4px;">Net Banking</div>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:18px;font-size:1.05rem;">
+              ❤ Donate ₹500 Securely
+            </button>
+            <p style="text-align:center;font-size:.8rem;color:var(--text-muted);margin-top:12px;">🔒 Secured by 256-bit SSL · 80G Tax Receipt · Instant Confirmation</p>
+          </form>
+
+          <!-- SUCCESS -->
+          <div id="donateSuccess" class="donate-success">
+            <div class="donate-success-icon">✅</div>
+            <h2 style="color:var(--green-900);margin-bottom:12px;">Thank You for Your Kindness!</h2>
+            <p style="margin-bottom:24px;">Your donation of <strong>₹500</strong> to <strong>Shiksha Prakaash</strong> has been received. You are now helping change a child's life.</p>
+            <div style="background:var(--green-50);border-radius:var(--radius-lg);padding:24px;margin-bottom:24px;">
+              <div class="donation-poster">
+                <div class="poster-org">Seva Trust — Making India Better</div>
+                <div class="poster-logo">💚</div>
+                <div class="poster-headline">I Supported Education Today!</div>
+                <div class="poster-amount">₹500</div>
+                <div class="poster-cause">Donated to Shiksha Prakaash — Education Program</div>
+                <hr class="poster-divider">
+                <div class="poster-cta">Join me in supporting this cause — scan to donate</div>
+                <div class="poster-qr">🔲</div>
+                <div class="poster-url">sevatrust.org/donate</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;">
+              <button class="btn btn-primary btn-sm">⬇ Download Receipt</button>
+              <button class="btn btn-secondary btn-sm">📤 Share Poster</button>
+              <a href="index.html" class="btn btn-secondary btn-sm">🏠 Home</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <div class="donate-sidebar">
+        <div style="background:#fff;border-radius:var(--radius-xl);padding:32px;box-shadow:var(--shadow-md);margin-bottom:24px;">
+          <h4 style="color:var(--green-900);margin-bottom:20px;">Your Impact</h4>
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div style="display:flex;align-items:center;gap:12px;padding:12px;background:var(--green-50);border-radius:var(--radius-md);">
+              <span style="font-size:1.5rem;">📚</span>
+              <div><div style="font-weight:600;font-size:.9rem;color:var(--green-900);">₹500</div><div style="font-size:.82rem;color:var(--text-muted);">Provides books for 1 child for a year</div></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;padding:12px;background:var(--earth-50);border-radius:var(--radius-md);">
+              <span style="font-size:1.5rem;">🍱</span>
+              <div><div style="font-weight:600;font-size:.9rem;color:var(--green-900);">₹1,000</div><div style="font-size:.82rem;color:var(--text-muted);">Feeds a family of 4 for a week</div></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;padding:12px;background:var(--green-50);border-radius:var(--radius-md);">
+              <span style="font-size:1.5rem;">🌳</span>
+              <div><div style="font-weight:600;font-size:.9rem;color:var(--green-900);">₹200</div><div style="font-size:.82rem;color:var(--text-muted);">Plants & nurtures 5 trees</div></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;padding:12px;background:var(--earth-50);border-radius:var(--radius-md);">
+              <span style="font-size:1.5rem;">🏥</span>
+              <div><div style="font-weight:600;font-size:.9rem;color:var(--green-900);">₹750</div><div style="font-size:.82rem;color:var(--text-muted);">Free health checkup for 3 people</div></div>
+            </div>
+          </div>
+        </div>
+        <div style="background:var(--green-900);border-radius:var(--radius-xl);padding:28px;color:#fff;text-align:center;">
+          <div style="font-size:2rem;margin-bottom:12px;">📊</div>
+          <h4 style="color:#fff;margin-bottom:16px;">Fund Transparency</h4>
+          <div style="display:flex;flex-direction:column;gap:10px;text-align:left;">
+            <div style="display:flex;justify-content:space-between;font-size:.88rem;"><span style="color:rgba(255,255,255,.7);">Program Delivery</span><span style="font-weight:700;color:var(--green-400);">82%</span></div>
+            <div class="progress-bar" style="margin-top:-4px;"><div class="progress-fill" data-width="82" style="width:0;background:var(--green-400);"></div></div>
+            <div style="display:flex;justify-content:space-between;font-size:.88rem;"><span style="color:rgba(255,255,255,.7);">Operations</span><span style="font-weight:700;color:var(--earth-300);">12%</span></div>
+            <div class="progress-bar" style="margin-top:-4px;"><div class="progress-fill" data-width="12" style="width:0;background:var(--earth-300);"></div></div>
+            <div style="display:flex;justify-content:space-between;font-size:.88rem;"><span style="color:rgba(255,255,255,.7);">Fundraising</span><span style="font-weight:700;color:#fff;">6%</span></div>
+            <div class="progress-bar" style="margin-top:-4px;"><div class="progress-fill" data-width="6" style="width:0"></div></div>
+          </div>
+          <p style="font-size:.78rem;color:rgba(255,255,255,.55);margin-top:16px;">Certified by CA & verified annually</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-top"><div class="container"><div class="footer-grid">
+    <div class="footer-brand"><a href="index.html" class="nav-logo" style="margin-bottom:16px;display:inline-flex;"><div class="nav-logo-icon">🌿</div><div class="nav-logo-text">Seva Trust<span>Changing Lives Since 2012</span></div></a><p>A registered NGO committed to building equitable communities across India.</p></div>
+    <div><div class="footer-title">Quick Links</div><div class="footer-links"><a href="about.html">About Us</a><a href="programs.html">Programs</a><a href="events.html">Events</a><a href="volunteer.html">Volunteer</a></div></div>
+    <div><div class="footer-title">Transparency</div><div class="footer-links"><a href="transparency.html">Annual Reports</a><a href="transparency.html">Audit Reports</a><a href="transparency.html">Registration</a></div></div>
+    <div><div class="footer-title">Contact Us</div><div class="footer-contact"><div class="footer-contact-item"><span class="footer-contact-icon">📞</span><span>+91 98765 43210</span></div><div class="footer-contact-item"><span class="footer-contact-icon">✉</span><span>info@sevatrust.org</span></div></div></div>
+  </div></div></div>
+  <div class="footer-bottom"><div class="container"><p>© 2024 Seva Trust. All rights reserved.</p></div></div>
+</footer>
+<script src="js/main.js"></script>
+<script>
+document.querySelectorAll('.cause-option').forEach(opt => {
+  opt.addEventListener('click', () => {
+    document.querySelectorAll('.cause-option').forEach(o => o.classList.remove('active'));
+    opt.classList.add('active');
+  });
+});
+</script>
+</body></html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Programs — Seva Trust</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<style>
+.filter-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px;}
+.filter-tab{padding:8px 20px;border:1.5px solid var(--cream);border-radius:var(--radius-full);font-size:.85rem;font-weight:600;cursor:pointer;transition:var(--transition);background:#fff;color:var(--text-mid);}
+.filter-tab:hover{border-color:var(--green-400);color:var(--green-700);}
+.filter-tab.active{background:var(--green-600);border-color:var(--green-600);color:#fff;}
+</style>
+</head>
+<body>
+<header class="site-header"><nav class="nav-inner">
+  <a href="index.html" class="nav-logo"><div class="nav-logo-icon">🌿</div><div class="nav-logo-text">Seva Trust<span>Changing Lives Since 2012</span></div></a>
+  <div class="nav-links"><a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="programs.html" class="nav-link active">Programs</a><a href="events.html" class="nav-link">Events</a><a href="stories.html" class="nav-link">Stories</a><a href="volunteer.html" class="nav-link">Volunteer</a><a href="transparency.html" class="nav-link">Transparency</a><a href="contact.html" class="nav-link">Contact</a></div>
+  <div class="nav-actions"><a href="login.html" class="nav-login">Login</a><a href="donate.html" class="nav-donate">❤ Donate Now</a><button class="hamburger"><span></span><span></span><span></span></button></div>
+</nav></header>
+<div class="mobile-nav"><a href="index.html" class="nav-link">Home</a><a href="programs.html" class="nav-link">Programs</a><a href="events.html" class="nav-link">Events</a><a href="volunteer.html" class="nav-link">Volunteer</a><a href="donate.html" class="btn btn-primary">❤ Donate Now</a></div>
+
+<section class="page-hero">
+  <div class="container"><div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Programs</span></div>
+    <h1>Our Programs</h1>
+    <p>Six impact areas, one mission — creating a more equitable and compassionate India.</p>
+  </div></div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-tabs reveal">
+      <button class="filter-tab active">All Programs</button>
+      <button class="filter-tab">📚 Education</button>
+      <button class="filter-tab">🍱 Food Support</button>
+      <button class="filter-tab">🏥 Healthcare</button>
+      <button class="filter-tab">🌿 Environment</button>
+      <button class="filter-tab">👩 Women's Empowerment</button>
+      <button class="filter-tab">🏘 Rural Support</button>
+    </div>
+    <div class="grid-3">
+      <!-- Program 1 -->
+      <div class="program-card reveal">
+        <div class="program-card-img"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=560&h=350&fit=crop" alt="Shiksha"><span class="program-card-cat">📚 Education</span></div>
+        <div class="program-card-body">
+          <h3 class="program-card-title">Shiksha Prakaash</h3>
+          <p class="program-card-desc">Quality education, books, uniforms, and digital learning for children in rural communities.</p>
+          <div class="program-meta"><span>👶 3,200 children</span><span>📍 12 states</span></div>
+          <div class="progress-wrap"><div class="progress-label"><span>Raised: ₹18,00,000</span><span style="color:var(--green-600)">72%</span></div><div class="progress-bar"><div class="progress-fill" data-width="72" style="width:0"></div></div></div>
+          <div class="card-actions"><a href="donate.html" class="btn btn-primary btn-sm">❤ Donate</a><a href="program-details.html" class="btn btn-secondary btn-sm">Learn More</a></div>
+        </div>
+      </div>
+      <!-- Program 2 -->
+      <div class="program-card reveal delay-1">
+        <div class="program-card-img"><img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=560&h=350&fit=crop" alt="Annadan"><span class="program-card-cat">🍱 Food Support</span></div>
+        <div class="program-card-body">
+          <h3 class="program-card-title">Annadan Seva</h3>
+          <p class="program-card-desc">Daily meal distribution ensuring no family goes to bed hungry in urban and rural areas.</p>
+          <div class="program-meta"><span>🍽 2.5M meals</span><span>📍 18 states</span></div>
+          <div class="progress-wrap"><div class="progress-label"><span>Raised: ₹35,20,000</span><span style="color:var(--green-600)">88%</span></div><div class="progress-bar"><div class="progress-fill" data-width="88" style="width:0"></div></div></div>
+          <div class="card-actions"><a href="donate.html" class="btn btn-primary btn-sm">❤ Donate</a><a href="program-details.html" class="btn btn-secondary btn-sm">Learn More</a></div>
+        </div>
+      </div>
+      <!-- Program 3 -->
+      <div class="program-card reveal delay-2">
+        <div class="program-card-img"><img src="https://images.unsplash.com/photo-1542601906897-ecd5b02e0428?w=560&h=350&fit=crop" alt="Harit"><span class="program-card-cat">🌿 Environment</span></div>
+        <div class="program-card-body">
+          <h3 class="program-card-title">Harit Bharat Abhiyan</h3>
+          <p class="program-card-desc">Restoring India's green cover with community plantation drives in degraded areas.</p>
+          <div class="program-meta"><span>🌳 50,000 trees</span><span>📍 8 states</span></div>
+          <div class="progress-wrap"><div class="progress-label"><span>Raised: ₹9,00,000</span><span style="color:var(--green-600)">60%</span></div><div class="progress-bar"><div class="progress-fill" data-width="60" style="width:0"></div></div></div>
+          <div class="card-actions"><a href="donate.html" class="btn btn-primary btn-sm">❤ Donate</a><a href="program-details.html" class="btn btn-secondary btn-sm">Learn More</a></div>
+        </div>
+      </div>
+      <!-- Program 4 -->
+      <div class="program-card reveal">
+        <div class="program-card-img"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=560&h=350&fit=crop" alt="Arogya"><span class="program-card-cat">🏥 Healthcare</span></div>
+        <div class="program-card-body">
+          <h3 class="program-card-title">Arogya Seva</h3>
+          <p class="program-card-desc">Free health camps, medicines, and health awareness for underprivileged communities.</p>
+          <div class="program-meta"><span>🏥 12,000 consultations</span><span>📍 10 states</span></div>
+          <div class="progress-wrap"><div class="progress-label"><span>Raised: ₹12,50,000</span><span style="color:var(--green-600)">50%</span></div><div class="progress-bar"><div class="progress-fill" data-width="50" style="width:0"></div></div></div>
+          <div class="card-actions"><a href="donate.html" class="btn btn-primary btn-sm">❤ Donate</a><a href="program-details.html" class="btn btn-secondary btn-sm">Learn More</a></div>
+        </div>
+      </div>
+      <!-- Program 5 -->
+      <div class="program-card reveal delay-1">
+        <div class="program-card-img"><img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=560&h=350&fit=crop" alt="Shakti"><span class="program-card-cat">👩 Women's Empowerment</span></div>
+        <div class="program-card-body">
+          <h3 class="program-card-title">Shakti Swarojgar</h3>
+          <p class="program-card-desc">Vocational training and micro-enterprise support for rural women seeking economic independence.</p>
+          <div class="program-meta"><span>👩 800 women</span><span>📍 7 states</span></div>
+          <div class="progress-wrap"><div class="progress-label"><span>Raised: ₹8,40,000</span><span style="color:var(--green-600)">42%</span></div><div class="progress-bar"><div class="progress-fill" data-width="42" style="width:0"></div></div></div>
+          <div class="card-actions"><a href="donate.html" class="btn btn-primary btn-sm">❤ Donate</a><a href="program-details.html" class="btn btn-secondary btn-sm">Learn More</a></div>
+        </div>
+      </div>
+      <!-- Program 6 -->
+      <div class="program-card reveal delay-2">
+        <div class="program-card-img"><img src="https://images.unsplash.com/photo-1594398901394-4e34939a4fd0?w=560&h=350&fit=crop" alt="Gram"><span class="program-card-cat">🏘 Rural Support</span></div>
+        <div class="program-card-body">
+          <h3 class="program-card-title">Gram Vikas Yojana</h3>
+          <p class="program-card-desc">Comprehensive rural development covering sanitation, clean water, and livelihood in 50+ villages.</p>
+          <div class="program-meta"><span>🏘 50+ villages</span><span>📍 6 states</span></div>
+          <div class="progress-wrap"><div class="progress-label"><span>Raised: ₹6,20,000</span><span style="color:var(--green-600)">31%</span></div><div class="progress-bar"><div class="progress-fill" data-width="31" style="width:0"></div></div></div>
+          <div class="card-actions"><a href="donate.html" class="btn btn-primary btn-sm">❤ Donate</a><a href="program-details.html" class="btn btn-secondary btn-sm">Learn More</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-top"><div class="container"><div class="footer-grid">
+    <div class="footer-brand"><a href="index.html" class="nav-logo" style="margin-bottom:16px;display:inline-flex;"><div class="nav-logo-icon">🌿</div><div class="nav-logo-text">Seva Trust<span>Changing Lives Since 2012</span></div></a><p>A registered NGO committed to building equitable communities across India.</p><div class="social-links" style="margin-top:20px;"><a href="#" class="social-link">f</a><a href="#" class="social-link">📸</a><a href="#" class="social-link">▶</a><a href="#" class="social-link">𝕏</a></div></div>
+    <div><div class="footer-title">Quick Links</div><div class="footer-links"><a href="about.html">About Us</a><a href="programs.html">Programs</a><a href="events.html">Events</a><a href="volunteer.html">Volunteer</a><a href="donate.html">Donate</a></div></div>
+    <div><div class="footer-title">Transparency</div><div class="footer-links"><a href="transparency.html">Annual Reports</a><a href="transparency.html">Audit Reports</a><a href="transparency.html">Registration</a></div></div>
+    <div><div class="footer-title">Contact Us</div><div class="footer-contact"><div class="footer-contact-item"><span class="footer-contact-icon">📍</span><span>42 Green Valley Road, Pune 411001</span></div><div class="footer-contact-item"><span class="footer-contact-icon">📞</span><span>+91 98765 43210</span></div><div class="footer-contact-item"><span class="footer-contact-icon">✉</span><span>info@sevatrust.org</span></div></div></div>
+  </div></div></div>
+  <div class="footer-bottom"><div class="container"><p>© 2024 Seva Trust. All rights reserved.</p></div></div>
+</footer>
+<script src="js/main.js"></script>
+<script>
+document.querySelectorAll('.filter-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+  });
+});
+</script>
+</body></html>
